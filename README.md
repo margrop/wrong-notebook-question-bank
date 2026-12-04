@@ -1,6 +1,6 @@
 # wrong-notebook-question-bank
 
-智能错题本（[margrop/wrong-notebook](https://github.com/margrop/wrong-notebook)）的共享题库仓库。
+小马AI错题本（[margrop/wrong-notebook](https://github.com/margrop/wrong-notebook)）的共享题库仓库。
 
 题库按来源、学段、学科打包为 JSON。应用的「真题库」页可以直接从本仓库下载并导入；导入的题目默认只进入真题库，也可以选择同时写入错题本。举一反三练习会按知识点从已导入的题库中选题。
 

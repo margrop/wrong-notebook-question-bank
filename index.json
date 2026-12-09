@@ -1,7 +1,7 @@
 {
   "format": "wrong-notebook-question-bank-index",
   "version": 1,
-  "updatedAt": "2026-11-16",
+  "updatedAt": "2026-12-09",
   "packages": [
     {
       "id": "ai-math-thinking-primary-math-calculation",
@@ -85,6 +85,24 @@
       "file": "banks/ai-math-thinking/ai-math-thinking-primary-math-number-theory.json",
       "sizeBytes": 204879,
       "sha256": "0acd6ab8430a9af846b8ed7ae4baa38c6c105189f702b3be2e0ff1a951c91279"
+    },
+    {
+      "id": "tal-scq5k-primary-math",
+      "title": "TAL-SCQ5K 小学数学竞赛题",
+      "description": "TAL-SCQ5K-CN 中文子集的小学数学单选题，保留上游的答案、解析及已有知识点路径。",
+      "collection": "tal-scq5k",
+      "stage": "primary",
+      "subject": "math",
+      "grades": [],
+      "count": 2809,
+      "tagged": true,
+      "source": "math-eval/TAL-SCQ5K（好未来教育集团）",
+      "sourceUrl": "https://github.com/math-eval/TAL-SCQ5K/tree/8a66d6e14c65ba002beda39747e6b7c43bd2d472",
+      "license": "MIT",
+      "updatedAt": "2026-12-09",
+      "file": "banks/tal-scq5k/tal-scq5k-primary-math.json",
+      "sizeBytes": 2453721,
+      "sha256": "ffa6605e74552fec2d6efbc8c650a949bdd32f17bcad72264e2caf018f24b46a"
     },
     {
       "id": "taxonomy-primary-math",
@@ -183,6 +201,24 @@
       "file": "banks/taxonomy/taxonomy-primary-science.json",
       "sizeBytes": 559756,
       "sha256": "796282fb37eaf2ccadc0d0389e2e194721e07a920057d7a51e0c9f34b2be58ed"
+    },
+    {
+      "id": "tal-scq5k-junior-high-math",
+      "title": "TAL-SCQ5K 初中数学竞赛题",
+      "description": "TAL-SCQ5K-CN 中文子集的初中数学单选题，保留上游的答案、解析及已有知识点路径。",
+      "collection": "tal-scq5k",
+      "stage": "junior_high",
+      "subject": "math",
+      "grades": [],
+      "count": 980,
+      "tagged": true,
+      "source": "math-eval/TAL-SCQ5K（好未来教育集团）",
+      "sourceUrl": "https://github.com/math-eval/TAL-SCQ5K/tree/8a66d6e14c65ba002beda39747e6b7c43bd2d472",
+      "license": "MIT",
+      "updatedAt": "2026-12-09",
+      "file": "banks/tal-scq5k/tal-scq5k-junior-high-math.json",
+      "sizeBytes": 1035815,
+      "sha256": "a566ea23bb9325b542b99713d7570645975344a79fe30bd27d28f23d415729cf"
     },
     {
       "id": "taxonomy-junior-high-math",
@@ -395,6 +431,24 @@
       "file": "banks/gaokao/gaokao-senior-high-math.json",
       "sizeBytes": 1169339,
       "sha256": "2a41eeb755f882f8487750f02318069401081f91d83908979d5681ab10a28721"
+    },
+    {
+      "id": "tal-scq5k-senior-high-math",
+      "title": "TAL-SCQ5K 高中数学竞赛题",
+      "description": "TAL-SCQ5K-CN 中文子集的高中数学单选题，保留上游的答案、解析及已有知识点路径。",
+      "collection": "tal-scq5k",
+      "stage": "senior_high",
+      "subject": "math",
+      "grades": [],
+      "count": 925,
+      "tagged": true,
+      "source": "math-eval/TAL-SCQ5K（好未来教育集团）",
+      "sourceUrl": "https://github.com/math-eval/TAL-SCQ5K/tree/8a66d6e14c65ba002beda39747e6b7c43bd2d472",
+      "license": "MIT",
+      "updatedAt": "2026-12-09",
+      "file": "banks/tal-scq5k/tal-scq5k-senior-high-math.json",
+      "sizeBytes": 1137357,
+      "sha256": "83944f37a3875c4893575536d0de23a7b10667f6b80fdae48a1e8edff7c1a2b7"
     },
     {
       "id": "taxonomy-senior-high-math",

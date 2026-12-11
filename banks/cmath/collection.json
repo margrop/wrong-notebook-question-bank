@@ -1,0 +1,14 @@
+{
+  "id": "cmath",
+  "title": "CMATH 小学数学应用题",
+  "description": "小米团队公开的中文小学数学应用题开发集。一至六年级各 100 道，保留上游题干、年级和标准答案。",
+  "origin": "third_party",
+  "source": "XiaoMi/cmath",
+  "sourceUrl": "https://github.com/XiaoMi/cmath/tree/9fa13ef0b2d03f5a18c1ace7001248d3981d65ea",
+  "license": "CC-BY-4.0",
+  "obtainedAt": "2026-12-09",
+  "maintainers": [
+    "margrop"
+  ],
+  "notes": "从 XiaoMi/cmath 固定提交 9fa13ef0b2d03f5a18c1ace7001248d3981d65ea 的 datasets/cmath_dev.jsonl 整理，公开开发集 600 道题全部收入。题型归为解答题，input、golden、grade 分别映射为题干、答案和年级。清理了第 136 条的题号前缀。上游只提供标准答案，解析留空。另行发布的干扰评测集属于模型稳健性测试。\n\n上游论文记载题目收集自网上公开的中文小学教辅和试卷，发布文件没有逐题出处。本次按仓库维护者的收录决定引入这份公开开发集。\n\n署名 Tianwen Wei、Jian Luan、Wei Liu、Shuang Dong、Bin Wang。原作 CMATH: Can Your Language Model Pass Chinese Elementary School Math Test?（2023），https://arxiv.org/abs/2306.16636 。数据集沿用上游 README 声明的 CC BY 4.0 许可，https://creativecommons.org/licenses/by/4.0/ 。本仓库将数据转换成了小马错题本题库格式。"
+}

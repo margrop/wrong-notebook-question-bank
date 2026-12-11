@@ -2,18 +2,19 @@
 
 > 本文件由 `python3 scripts/qbank.py build` 生成，请勿手工修改。
 
-共 4 个来源集、32 个题库包、21861 道题。
+共 5 个来源集、33 个题库包、22461 道题。
 
 ## 来源集
 
 | 来源集 | 名称 | 来源 | 许可 | 包数 | 题数 | 维护者 |
 |---|---|---|---|---:|---:|---|
 | [`ai-math-thinking`](../banks/ai-math-thinking/collection.json) | AI新编数学思维训练 | margrop 的 AI辅助独立新编题目 | CC-BY-NC-4.0 | 4 | 867 | [@margrop](https://github.com/margrop) |
+| [`cmath`](../banks/cmath/collection.json) | CMATH 小学数学应用题 | [XiaoMi/cmath](https://github.com/XiaoMi/cmath/tree/9fa13ef0b2d03f5a18c1ace7001248d3981d65ea) | CC-BY-4.0 | 1 | 600 | [@margrop](https://github.com/margrop) |
 | [`gaokao`](../banks/gaokao/collection.json) | 高考真题汇编（2010–2024） | [rainewhk/gaokao（整合 GAOKAO-Bench / GAOKAO-Bench-Updates）](https://github.com/rainewhk/gaokao) | Apache-2.0 | 9 | 3085 | [@margrop](https://github.com/margrop) |
 | [`tal-scq5k`](../banks/tal-scq5k/collection.json) | TAL-SCQ5K 中文数学竞赛题库 | [math-eval/TAL-SCQ5K（好未来教育集团）](https://github.com/math-eval/TAL-SCQ5K/tree/8a66d6e14c65ba002beda39747e6b7c43bd2d472) | MIT | 3 | 4714 | [@margrop](https://github.com/margrop) |
 | [`taxonomy`](../banks/taxonomy/collection.json) | 中小学分科知识点题库 | [cn-math-taxonomy](https://github.com/xiaoyang111222/cn-math-taxonomy) | CC-BY-NC-4.0 | 16 | 13195 | [@margrop](https://github.com/margrop) |
 
-## 小学（8928 题）
+## 小学（9528 题）
 
 | 学科 | 题库包 | 名称 | 题数 | 年级 | 知识点 | 许可 | 大小 |
 |---|---|---|---:|---|---|---|---:|
@@ -21,6 +22,7 @@
 | 数学 | [`ai-math-thinking-primary-math-combinatorics`](../banks/ai-math-thinking/ai-math-thinking-primary-math-combinatorics.json) | AI新编小学组合（三至六年级） | 188 | 3–6 | 有 | CC-BY-NC-4.0 | 324 KB |
 | 数学 | [`ai-math-thinking-primary-math-counting`](../banks/ai-math-thinking/ai-math-thinking-primary-math-counting.json) | AI新编小学计数（三至六年级） | 257 | 3–6 | 有 | CC-BY-NC-4.0 | 378 KB |
 | 数学 | [`ai-math-thinking-primary-math-number-theory`](../banks/ai-math-thinking/ai-math-thinking-primary-math-number-theory.json) | AI新编小学数论（五至六年级） | 128 | 5–6 | 有 | CC-BY-NC-4.0 | 200 KB |
+| 数学 | [`cmath-primary-math`](../banks/cmath/cmath-primary-math.json) | CMATH 小学数学应用题 | 600 | 1–6 | 无 | CC-BY-4.0 | 119 KB |
 | 数学 | [`tal-scq5k-primary-math`](../banks/tal-scq5k/tal-scq5k-primary-math.json) | TAL-SCQ5K 小学数学竞赛题 | 2809 | — | 有 | MIT | 2396 KB |
 | 数学 | [`taxonomy-primary-math`](../banks/taxonomy/taxonomy-primary-math.json) | 数学题库（小学） | 1136 | 1–6 | 有 | CC-BY-NC-4.0 | 480 KB |
 | 英语 | [`taxonomy-primary-english`](../banks/taxonomy/taxonomy-primary-english.json) | 英语题库（小学） | 1100 | 3–6 | 有 | CC-BY-NC-4.0 | 484 KB |

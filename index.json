@@ -1,7 +1,7 @@
 {
   "format": "wrong-notebook-question-bank-index",
   "version": 1,
-  "updatedAt": "2026-12-09",
+  "updatedAt": "2026-12-11",
   "packages": [
     {
       "id": "ai-math-thinking-primary-math-calculation",
@@ -85,6 +85,31 @@
       "file": "banks/ai-math-thinking/ai-math-thinking-primary-math-number-theory.json",
       "sizeBytes": 204879,
       "sha256": "0acd6ab8430a9af846b8ed7ae4baa38c6c105189f702b3be2e0ff1a951c91279"
+    },
+    {
+      "id": "cmath-primary-math",
+      "title": "CMATH 小学数学应用题",
+      "description": "CMATH 公开开发集整理成真题库格式，一至六年级各 100 道数学应用题。原作者 Tianwen Wei、Jian Luan、Wei Liu、Shuang Dong、Bin Wang。许可 https://creativecommons.org/licenses/by/4.0/ 。",
+      "collection": "cmath",
+      "stage": "primary",
+      "subject": "math",
+      "grades": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "count": 600,
+      "tagged": false,
+      "source": "XiaoMi/cmath",
+      "sourceUrl": "https://github.com/XiaoMi/cmath/tree/9fa13ef0b2d03f5a18c1ace7001248d3981d65ea",
+      "license": "CC-BY-4.0",
+      "updatedAt": "2026-12-11",
+      "file": "banks/cmath/cmath-primary-math.json",
+      "sizeBytes": 121399,
+      "sha256": "737d950f615e2ed1bf26e6a02186df23f30a385f0cffeb4d165ffdf7a0a70efa"
     },
     {
       "id": "tal-scq5k-primary-math",

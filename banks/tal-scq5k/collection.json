@@ -1,0 +1,14 @@
+{
+  "id": "tal-scq5k",
+  "title": "TAL-SCQ5K 中文数学竞赛题库",
+  "description": "好未来教育集团发布的 TAL-SCQ5K-CN 数学竞赛单选题，分小学、初中、高中，保留题干、选项、上游答案、解析及已有知识点路径。",
+  "origin": "third_party",
+  "source": "math-eval/TAL-SCQ5K（好未来教育集团）",
+  "sourceUrl": "https://github.com/math-eval/TAL-SCQ5K/tree/8a66d6e14c65ba002beda39747e6b7c43bd2d472",
+  "license": "MIT",
+  "obtainedAt": "2026-12-09",
+  "maintainers": [
+    "margrop"
+  ],
+  "notes": "来源为上游固定提交 8a66d6e14c65ba002beda39747e6b7c43bd2d472 的 TAL-SCQ5K-CN 子集，合计 5,000 条训练与测试记录。按上游 prime、mid、high 分为小学、初中、高中包，依次收录 2,809、980、925 道单选题。上游未给出统一的年级字段，各包保留学段信息。\n\n题号沿用上游全局编号并加 tal- 前缀。题干、选项字母、答案及解析对应原始字段，难度 0–4 对应 1–5 星。完整保留知识点路径，并补充路径中与应用同学段标签完全同名的知识点。竞赛出处按上游顺序保留可放入 200 字限制的完整条目。\n\n清理题号及 HTML 排版，统一 LaTeX 定界符、排版命令、残缺的数字范围和纯数字选项。共跳过 286 条记录，其中同题去重 235 条、同题答案冲突 18 条、教辅出处 16 条、缺有效选项 6 条、正确选项重复 5 条、缺图或缺算式 5 条、题干公式残缺 1 条。\n\n答案和解析沿用上游。已知个别原始表述有误，例如 2013 年辽宁全国高中数学联赛初赛第 6 题的原解析将最大值写作最小值。\n\n署名为 TAL Education Group（好未来教育集团）。上游 README 的 Licensing Information 声明数据集以 MIT 许可发布。\n\nMIT License\n\nPermission is hereby granted,free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE."
+}
